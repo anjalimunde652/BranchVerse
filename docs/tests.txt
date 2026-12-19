@@ -1,0 +1,27 @@
+
+> test
+> node --test
+
+✔ validate forks and preserve parent in MongoDB (1011.546014ms)
+✔ capacity boundary has no finite mean (1.349126ms)
+✔ one API loss overloads baseline (0.260366ms)
+✔ cache bypass restores original demand (0.124275ms)
+✔ full cache shields reads during database loss (0.207172ms)
+✔ cost persists during failures (0.105503ms)
+✔ two 100/s queues at 50/s take 40ms (0.165448ms)
+✔ losing the only API replica is explicitly unstable (0.677073ms)
+✔ database outage saturates offered database reads (0.317745ms)
+✔ database outage remains stable when a full cache shields all reads (0.786977ms)
+✔ simultaneous API and database saturation is reported (0.340765ms)
+✔ multiple low-headroom resources remain reported as stable (1.063335ms)
+✔ negative and non-finite simulation inputs are rejected (0.721756ms)
+✔ invalid replica, capacity, cache, and failure inputs are rejected (0.215705ms)
+✔ serialized results contain no Infinity or NaN values (1.003597ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1683.860722
